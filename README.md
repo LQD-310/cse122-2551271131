@@ -2,7 +2,7 @@
 
 ## 1. Giới thiệu
 
-Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5 và CSS3. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex11`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS và tài nguyên hình ảnh đi kèm.
+Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5, CSS3 và JavaScript. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex12`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS, mã JavaScript và tài nguyên hình ảnh đi kèm.
 
 ## 2. Danh sách bài tập
 
@@ -19,6 +19,7 @@ Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiế
 | `ex09` | Hồ sơ cá nhân – Nguyễn Văn An | `ex09/index.html` |
 | `ex10` | Liên hệ với chúng tôi | `ex10/index.html` |
 | `ex11` | Thư viện ảnh Việt Nam | `ex11/index.html` |
+| `ex12` | Ứng dụng In lịch tờ theo Ngày - Tháng - Năm | `ex12/index.html` |
 
 ## 3. Cấu trúc thư mục
 
@@ -29,15 +30,15 @@ cse122-2551271131/
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
-├── ex02/
+├── ...
+├── ex11/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/
-├── ...
-└── ex11/
+└── ex12/
     ├── index.html
     ├── css/style.css
-    └── images/
+    └── js/script.js
 ```
 
 ## 4. Cách chạy
@@ -47,7 +48,7 @@ cse122-2551271131/
    git clone https://github.com/LQD-310/cse122-2551271131.git
    ```
 2. Mở dự án bằng **VS Code** hoặc trình duyệt web bất kỳ:
-   - **Cách 1 (Trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, `ex02/index.html`, … `ex11/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
+   - **Cách 1 (Trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex12/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
    - **Cách 2 (VS Code Live Server):** Cài tiện ích **Live Server**, nhấn chuột phải vào tệp `exXX/index.html` và chọn **Open with Live Server**.
 
 ## 5. Ảnh chụp giao diện
