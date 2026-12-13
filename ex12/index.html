@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ứng dụng In lịch tờ theo Ngày - Tháng - Năm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="calendar-app">
+    <h1 class="visually-hidden">Ứng dụng In lịch tờ theo Ngày - Tháng - Năm</h1>
+
+    <section class="calendar-sheet" id="calendar-result" aria-live="polite" aria-label="Tờ lịch ngày đã chọn">
+      <div class="calendar-year" id="display-year">2026</div>
+      <div class="calendar-month" id="display-month">Tháng 12</div>
+      <div class="calendar-day" id="display-day">24</div>
+      <div class="calendar-weekday" id="display-weekday">Thứ Năm</div>
+    </section>
+
+    <p class="greeting" id="greeting-message" aria-live="polite">Chào buổi sáng!</p>
+
+    <form class="calendar-form" id="calendar-form" novalidate>
+      <div class="form-field">
+        <label class="form-label" for="input-day">Ngày</label>
+        <input
+          class="form-input"
+          type="number"
+          id="input-day"
+          name="day"
+          min="1"
+          max="31"
+          value="24"
+          required
+          aria-describedby="form-feedback"
+        >
+      </div>
+
+      <div class="form-field">
+        <label class="form-label" for="input-month">Tháng</label>
+        <input
+          class="form-input"
+          type="number"
+          id="input-month"
+          name="month"
+          min="1"
+          max="12"
+          value="12"
+          required
+          aria-describedby="form-feedback"
+        >
+      </div>
+
+      <div class="form-field">
+        <label class="form-label" for="input-year">Năm</label>
+        <input
+          class="form-input form-input--year"
+          type="number"
+          id="input-year"
+          name="year"
+          min="1"
+          max="9999"
+          value="2026"
+          required
+          aria-describedby="form-feedback"
+        >
+      </div>
+
+      <button class="btn-submit" type="submit">In lịch</button>
+    </form>
+
+    <p class="form-feedback" id="form-feedback" role="alert" aria-live="assertive"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
