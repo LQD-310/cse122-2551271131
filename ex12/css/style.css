@@ -1,0 +1,214 @@
+:root {
+  --color-red: #C62828;
+  --color-blue: #1565C0;
+  --color-border: #CCCCCC;
+  --color-white: #FFFFFF;
+  --color-card-bg: rgba(255, 255, 255, 0.96);
+  --color-page-bg: #EEF2F6;
+  --color-text: #263238;
+  --color-input-border: #CFD8DC;
+  --color-btn-bg: #546E7A;
+  --color-btn-hover: #455A64;
+  --color-error: #B71C1C;
+
+  --radius-card: 10px;
+  --radius-sheet: 4px;
+  --radius-form: 8px;
+  --radius-control: 4px;
+
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --font-serif: "Times New Roman", Times, serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background-color: var(--color-page-bg);
+  background-image: radial-gradient(rgba(21, 101, 192, 0.08) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.calendar-app {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px 20px 20px;
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.calendar-sheet {
+  padding: 20px 16px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sheet);
+  font-family: var(--font-serif);
+}
+
+.calendar-year {
+  font-size: 16px;
+  color: var(--color-red);
+  line-height: 1.4;
+}
+
+.calendar-month {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-blue);
+  margin-top: 2px;
+  line-height: 1.4;
+}
+
+.calendar-day {
+  font-size: 52px;
+  font-weight: 700;
+  color: var(--color-red);
+  line-height: 1.15;
+  margin: 4px 0;
+}
+
+.calendar-weekday {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-blue);
+  line-height: 1.4;
+}
+
+.greeting {
+  margin: 16px 0;
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--color-red);
+}
+
+.calendar-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 12px;
+  border: 2px solid var(--color-blue);
+  border-radius: var(--radius-form);
+  background-color: var(--color-white);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.form-input {
+  width: 68px;
+  padding: 6px 8px;
+  border: 1px solid var(--color-input-border);
+  border-radius: var(--radius-control);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  text-align: center;
+  color: var(--color-text);
+}
+
+.form-input--year {
+  width: 82px;
+}
+
+.form-input:focus {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 1px;
+  border-color: var(--color-blue);
+}
+
+.btn-submit {
+  padding: 10px 14px;
+  border: none;
+  border-radius: var(--radius-control);
+  background-color: var(--color-btn-bg);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover,
+.btn-submit:focus-visible {
+  background-color: var(--color-btn-hover);
+}
+
+.form-feedback {
+  min-height: 20px;
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--color-error);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .calendar-app {
+    padding: 18px 14px 16px;
+  }
+
+  .calendar-day {
+    font-size: 44px;
+  }
+
+  .calendar-form {
+    flex-wrap: wrap;
+    gap: 10px 8px;
+  }
+
+  .form-field {
+    flex: 1 1 80px;
+  }
+
+  .form-input,
+  .form-input--year {
+    width: 100%;
+  }
+
+  .btn-submit {
+    width: 100%;
+    margin-top: 4px;
+  }
+}
