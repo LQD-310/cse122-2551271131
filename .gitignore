@@ -1,0 +1,13 @@
+# macOS & Windows system files
+.DS_Store
+Thumbs.db
+
+# Editor & IDE settings
+.vscode/
+
+# Logs
+*.log
+
+# Dependencies & build output
+node_modules/
+dist/
