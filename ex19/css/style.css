@@ -1,0 +1,122 @@
+:root {
+  --color-page-bg: #fffaf2;
+  --color-surface: #ffffff;
+  --color-title: #C9A227;
+  --color-border: #E07B00;
+  --color-highlight: #c62828;
+  --color-text: #2b2b2b;
+  --shadow-image: 0 12px 28px rgba(0, 0, 0, 0.22);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.06);
+  --radius-card: 12px;
+  --radius-media: 8px;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-ui: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 16px;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  line-height: 1.7;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 920px;
+}
+
+.destination-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+  padding: 28px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.destination-media {
+  margin: 0;
+}
+
+.destination-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-media);
+  box-shadow: var(--shadow-image);
+  object-fit: cover;
+}
+
+.destination-title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-title);
+  text-shadow: 1px 1px 0 #ffffff, 2px 3px 5px rgba(0, 0, 0, 0.28);
+  margin-bottom: 16px;
+}
+
+.content-box {
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-media);
+  padding: 18px 22px;
+  background-color: var(--color-surface);
+}
+
+.content-box p {
+  text-align: justify;
+  font-size: 1rem;
+  margin-bottom: 14px;
+}
+
+.content-box p:last-child {
+  margin-bottom: 0;
+}
+
+.highlight-place {
+  color: var(--color-highlight);
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .destination-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 16px;
+  }
+
+  .destination-media {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .destination-title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .content-box {
+    padding: 16px;
+  }
+}
