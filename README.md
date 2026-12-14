@@ -2,7 +2,7 @@
 
 ## 1. Giới thiệu
 
-Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5, CSS3 và JavaScript. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex15`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS, mã JavaScript và tài nguyên hình ảnh đi kèm.
+Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5, CSS3 và JavaScript. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex16`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS, mã JavaScript và tài nguyên hình ảnh đi kèm.
 
 ## 2. Danh sách bài tập
 
@@ -23,6 +23,7 @@ Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiế
 | `ex13` | Đồng hồ số điện tử thời gian thực (`setInterval`) | `ex13/index.html` |
 | `ex14` | Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | `ex14/index.html` |
 | `ex15` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | `ex15/index.html` |
+| `ex16` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) | `ex16/index.html` |
 
 ## 3. Cấu trúc thư mục
 
@@ -34,12 +35,11 @@ cse122-2551271131/
 │   ├── index.html
 │   └── css/style.css
 ├── ...
-├── ex14/
+├── ex15/
 │   ├── index.html
 │   ├── css/style.css
-│   ├── js/script.js
-│   └── images/
-└── ex15/
+│   └── js/script.js
+└── ex16/
     ├── index.html
     ├── css/style.css
     └── js/script.js
@@ -52,7 +52,7 @@ cse122-2551271131/
    git clone https://github.com/LQD-310/cse122-2551271131.git
    ```
 2. Mở dự án bằng **VS Code** hoặc trình duyệt web bất kỳ:
-   - **Cách 1 (Trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex15/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
+   - **Cách 1 (Trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex16/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
    - **Cách 2 (VS Code Live Server):** Cài tiện ích **Live Server**, nhấn chuột phải vào tệp `exXX/index.html` và chọn **Open with Live Server**.
 
 ## 5. Ảnh chụp giao diện
