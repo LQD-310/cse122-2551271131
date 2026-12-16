@@ -1,0 +1,13 @@
+{
+  "name": "cse122-2551271131",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn Thiết kế Web (CSE122) — HTML5, CSS3 và JavaScript",
+  "private": true,
+  "scripts": {
+    "start": "npx live-server .",
+    "dev:ex18": "npx live-server ex18",
+    "dev:ex19": "npx live-server ex19"
+  },
+  "author": "Lưu Quốc Đạt (2551271131 - 67ANM1)",
+  "license": "MIT"
+}
