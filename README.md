@@ -28,12 +28,20 @@ Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiế
 | `ex18` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | `ex18/index.html` |
 | `ex19` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | `ex19/index.html` |
 
+### Ghi chú kỹ thuật Chương 3 (`ex18` – `ex19`)
+- **`ex18` (Bông điên điển):** Sử dụng CSS Grid `2fr 1fr`, hiệu ứng Drop Cap (`::first-letter`), danh sách 2 cột (`columns: 2`), hỗ trợ chế độ tối (`prefers-color-scheme: dark`) và responsive 1 cột trên màn hình nhỏ (`<= 720px`).
+- **`ex19` (Mũi Né):** Sử dụng CSS Grid `300px 1fr`, hiệu ứng chữ nổi khối bằng `text-shadow` kép, khung nội dung viền nét đứt `#e07b00`, hỗ trợ chế độ tối (`prefers-color-scheme: dark`) và responsive 1 cột trên mobile.
+
 ## 3. Cấu trúc thư mục
 
 ```text
 cse122-2551271131/
 ├── .gitignore
+├── package.json
 ├── README.md
+├── screenshots/
+│   ├── ex18.png
+│   └── ex19.png
 ├── ex01/
 │   ├── index.html
 │   └── css/style.css
@@ -41,11 +49,11 @@ cse122-2551271131/
 ├── ex18/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/
+│   └── images/Diendien.jpg
 └── ex19/
     ├── index.html
     ├── css/style.css
-    └── images/
+    └── images/muine.jpg
 ```
 
 ## 4. Cách chạy
@@ -53,18 +61,20 @@ cse122-2551271131/
 1. Tải repository về máy (hoặc clone bằng Git):
    ```bash
    git clone https://github.com/LQD-310/cse122-2551271131.git
+   cd cse122-2551271131
    ```
-2. Mở dự án bằng **VS Code** hoặc trình duyệt web bất kỳ:
+2. Mở dự án bằng **VS Code**, **npm script** hoặc trình duyệt web bất kỳ:
    - **Cách 1 (Trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex19/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
    - **Cách 2 (VS Code Live Server):** Cài tiện ích **Live Server**, nhấn chuột phải vào tệp `exXX/index.html` và chọn **Open with Live Server**.
+   - **Cách 3 (npm script):** Chạy `npm start` (hoặc `npm run dev:ex18`, `npm run dev:ex19`) để khởi động máy chủ cục bộ bằng `live-server`.
 
 ## 5. Ảnh chụp giao diện
 
-> Bạn có thể bổ sung ảnh chụp màn hình các bài tập vào thư mục `screenshots/` và nhúng tại đây:
->
-> ```markdown
-> ![Giao diện bài tập](screenshots/demo.png)
-> ```
+### Bài 18 — Bông điên điển & Danh sách ẩm thực 2 cột
+![Giao diện Bài 18 - Bông điên điển](screenshots/ex18.png)
+
+### Bài 19 — Mũi Né – Huyền bí và quyến rũ
+![Giao diện Bài 19 - Mũi Né](screenshots/ex19.png)
 
 ## 6. Thông tin tác giả
 
