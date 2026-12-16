@@ -1,8 +1,8 @@
 :root {
   --color-page-bg: #fffdf7;
   --color-surface: #ffffff;
-  --color-primary: #E65100;
-  --color-accent: #2E7D32;
+  --color-primary: #e65100;
+  --color-accent: #2e7d32;
   --color-accent-bg: #f4fbf4;
   --color-text: #2b2b2b;
   --color-divider: #f3e5d8;
@@ -11,6 +11,19 @@
   --radius-media: 8px;
   --font-serif: Georgia, "Times New Roman", serif;
   --font-ui: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #121212;
+    --color-surface: #1e1e1e;
+    --color-primary: #ff8a50;
+    --color-accent: #66bb6a;
+    --color-accent-bg: #172619;
+    --color-text: #e5e7eb;
+    --color-divider: #333333;
+    --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+  }
 }
 
 *,
