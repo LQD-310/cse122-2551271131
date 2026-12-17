@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="svg-filters" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="wave-filter">
+        <feTurbulence type="turbulence" baseFrequency="0.025 0.06" numOctaves="2" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="lab-wrapper">
+    <header class="lab-header">
+      <h1 class="lab-title">Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG Filter</h1>
+    </header>
+
+    <section class="showcase-box" aria-label="Khung trình diễn hiệu ứng ảnh">
+      <figure class="showcase-figure">
+        <img
+          src="images/hoahong.gif"
+          alt="Hoa hồng đỏ nở rộ trong khung thử nghiệm hiệu ứng"
+          width="480"
+          height="360"
+          decoding="async"
+          id="preview-image"
+          class="showcase-image effect-gray"
+        >
+        <figcaption class="gold-caption">Special For You</figcaption>
+      </figure>
+      <p class="effect-status" id="effect-status" role="status" aria-live="polite">
+        Hiệu ứng đang chọn: Gray
+      </p>
+    </section>
+
+    <section class="control-bar" id="control-bar" aria-label="Bảng chọn 13 hiệu ứng ảnh">
+      <button type="button" class="filter-btn is-active" data-effect="gray" aria-pressed="true">Gray</button>
+      <button type="button" class="filter-btn" data-effect="xray" aria-pressed="false">Xray</button>
+      <button type="button" class="filter-btn" data-effect="invert" aria-pressed="false">Invert</button>
+      <button type="button" class="filter-btn" data-effect="fliph" aria-pressed="false">FlipH</button>
+      <button type="button" class="filter-btn" data-effect="flipv" aria-pressed="false">FlipV</button>
+      <button type="button" class="filter-btn" data-effect="glow" aria-pressed="false">Glow</button>
+      <button type="button" class="filter-btn" data-effect="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" class="filter-btn" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" class="filter-btn" data-effect="drop-shadow" aria-pressed="false">DropShadow</button>
+      <button type="button" class="filter-btn" data-effect="blur" aria-pressed="false">Blur</button>
+      <button type="button" class="filter-btn" data-effect="wave" aria-pressed="false">Wave</button>
+      <button type="button" class="filter-btn" data-effect="mask" aria-pressed="false">Mask</button>
+      <button type="button" class="filter-btn" data-effect="alpha" aria-pressed="false">Alpha</button>
+    </section>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
