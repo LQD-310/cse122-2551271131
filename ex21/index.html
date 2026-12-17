@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hệ thống bài tập Lập trình Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="portal-layout">
+    <header class="portal-banner">
+      <img
+        src="images/LogoTT.gif"
+        alt="Logo Trung tâm Tin học"
+        width="64"
+        height="64"
+        decoding="async"
+        class="banner-logo"
+      >
+      <h1 class="banner-title">Hệ thống bài tập Lập trình Web</h1>
+    </header>
+
+    <nav class="portal-menu" aria-label="Danh mục bài tập chính">
+      <ul class="menu-list">
+        <li><a href="#html-basics" class="menu-link is-current">Ngôn ngữ HTML</a></li>
+        <li><a href="#js-basics" class="menu-link">Ngôn ngữ JavaScript</a></li>
+        <li><a href="#js-objects" class="menu-link">Các đối tượng trong JavaScript</a></li>
+        <li><a href="#css-modern" class="menu-link">CSS và bố cục hiện đại</a></li>
+      </ul>
+    </nav>
+
+    <main class="portal-main">
+      <section class="topic-section" id="html-basics" aria-labelledby="html-heading">
+        <h2 class="section-heading" id="html-heading">Bài tập HTML cơ bản</h2>
+
+        <ul class="subtopic-bar" aria-label="Chủ đề con">
+          <li>Đảo chuỗi</li>
+          <li>Phân tích chuỗi</li>
+          <li>Tìm và thay thế</li>
+        </ul>
+
+        <article class="preview-card">
+          <p class="preview-lead">Thiết kế trang web có nội dung như sau:</p>
+          <div class="preview-sample">
+            <p class="sample-org">Trung Tâm Tin học – ĐH KHTN</p>
+            <p class="sample-welcome">Chào mừng các bạn đến với ngôn ngữ HTML</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="topic-section" id="js-basics" aria-labelledby="js-heading">
+        <h2 class="section-heading" id="js-heading">Ngôn ngữ JavaScript</h2>
+        <p class="topic-summary">
+          Thực hành biến, hàm, câu lệnh điều kiện, vòng lặp và xử lý sự kiện người dùng trên trang web tương tác.
+        </p>
+      </section>
+
+      <section class="topic-section" id="js-objects" aria-labelledby="objects-heading">
+        <h2 class="section-heading" id="objects-heading">Các đối tượng trong JavaScript</h2>
+        <p class="topic-summary">
+          Làm việc với đối tượng String, Array, Date, Math và thao tác cây DOM để cập nhật giao diện động.
+        </p>
+      </section>
+
+      <section class="topic-section" id="css-modern" aria-labelledby="css-heading">
+        <h2 class="section-heading" id="css-heading">CSS và bố cục hiện đại</h2>
+        <p class="topic-summary">
+          Xây dựng bố cục cổng thông tin đa vùng bằng CSS Grid Areas, Flexbox và thiết kế đáp ứng với Media Queries.
+        </p>
+      </section>
+    </main>
+
+    <aside class="portal-ads" aria-label="Quảng cáo khóa học">
+      <figure class="ad-card">
+        <img
+          src="images/Qcao01.gif"
+          alt="Quảng cáo 1 — Khóa học Thiết kế Web HTML5 và CSS3"
+          width="200"
+          height="260"
+          loading="lazy"
+          decoding="async"
+          class="ad-image"
+        >
+        <figcaption class="ad-caption">Khóa học HTML5 &amp; CSS3</figcaption>
+      </figure>
+
+      <figure class="ad-card">
+        <img
+          src="images/Qcao02.gif"
+          alt="Quảng cáo 2 — Khóa học Lập trình JavaScript hiện đại"
+          width="200"
+          height="260"
+          loading="lazy"
+          decoding="async"
+          class="ad-image"
+        >
+        <figcaption class="ad-caption">Lập trình JavaScript</figcaption>
+      </figure>
+    </aside>
+  </div>
+</body>
+</html>
