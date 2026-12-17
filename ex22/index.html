@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chế độ Tối / Sáng — CSS Variables &amp; JS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="theme-wrapper">
+    <section class="theme-panel" aria-labelledby="theme-heading">
+      <header class="theme-header">
+        <h1 class="theme-title" id="theme-heading">Chế độ Tối / Sáng</h1>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Chuyển đổi giao diện Sáng và Tối"
+        >
+          <span class="toggle-thumb" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h2 class="feature-title">Biến CSS (CSS Variables)</h2>
+          <p class="feature-desc">
+            Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.dark-theme</code>.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <h2 class="feature-title">Chuyển đổi bằng JavaScript</h2>
+          <p class="feature-desc">
+            Nút gạt thêm hoặc bỏ class trên thẻ <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <h2 class="feature-title">Chuyển màu mượt</h2>
+          <p class="feature-desc">
+            Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.
+          </p>
+        </article>
+      </div>
+
+      <p class="theme-status" id="theme-status" role="status" aria-live="polite">
+        Đây là giao diện ở chế độ SÁNG (đang bật).
+      </p>
+    </section>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
