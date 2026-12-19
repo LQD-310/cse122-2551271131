@@ -13,6 +13,18 @@
   --font-ui: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #111827;
+    --color-surface: #1f2937;
+    --color-subbar-bg: #2d2616;
+    --color-subbar-border: #6b5420;
+    --color-card-border: #374151;
+    --color-text: #f3f4f6;
+    --color-text-muted: #d1d5db;
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -201,4 +213,41 @@ body {
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--color-text-muted);
+}
+
+@media (max-width: 720px) {
+  .portal-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .portal-banner {
+    padding: 14px 16px;
+  }
+
+  .banner-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .banner-title {
+    font-size: 1.25rem;
+  }
+
+  .portal-main {
+    padding: 18px 16px;
+  }
+
+  .portal-ads {
+    border-left: none;
+    border-top: 1px solid var(--color-card-border);
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }
