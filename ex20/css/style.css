@@ -147,19 +147,78 @@ body {
 }
 
 /* 13 CSS3 & SVG Filter Effects */
-.effect-gray { filter: grayscale(1); }
-.effect-xray { filter: grayscale(1) invert(1) contrast(1.35); }
-.effect-invert { filter: invert(1); }
-.effect-fliph { transform: scaleX(-1); }
-.effect-flipv { transform: scaleY(-1); }
-.effect-glow { filter: drop-shadow(0 0 18px #ffd54f) brightness(1.12); }
-.effect-shadow { filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.78)); }
-.effect-bold-shadow { filter: drop-shadow(12px 12px 0 rgba(0, 0, 0, 0.92)); }
-.effect-drop-shadow { filter: drop-shadow(10px 10px 14px rgba(13, 110, 253, 0.75)); }
-.effect-blur { filter: blur(4px); }
-.effect-wave { filter: url(#wave-filter); }
+.effect-gray {
+  filter: grayscale(1);
+}
+
+.effect-xray {
+  filter: grayscale(1) invert(1) contrast(1.35);
+}
+
+.effect-invert {
+  filter: invert(1);
+}
+
+.effect-fliph {
+  transform: scaleX(-1);
+}
+
+.effect-flipv {
+  transform: scaleY(-1);
+}
+
+.effect-glow {
+  filter: drop-shadow(0 0 18px #ffd54f) brightness(1.12);
+}
+
+.effect-shadow {
+  filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.78));
+}
+
+.effect-bold-shadow {
+  filter: drop-shadow(12px 12px 0 rgba(0, 0, 0, 0.92));
+}
+
+.effect-drop-shadow {
+  filter: drop-shadow(10px 10px 14px rgba(13, 110, 253, 0.75));
+}
+
+.effect-blur {
+  filter: blur(4px);
+}
+
+.effect-wave {
+  filter: url(#wave-filter);
+}
+
 .effect-mask {
   -webkit-mask-image: radial-gradient(circle, #000000 50%, transparent 98%);
   mask-image: radial-gradient(circle, #000000 50%, transparent 98%);
 }
-.effect-alpha { filter: opacity(0.45); }
+
+.effect-alpha {
+  filter: opacity(0.45);
+}
+
+@media (max-width: 720px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .lab-title {
+    font-size: 1.2rem;
+  }
+
+  .showcase-box {
+    padding: 16px;
+  }
+
+  .gold-caption {
+    font-size: 1.45rem;
+  }
+
+  .filter-btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+}
