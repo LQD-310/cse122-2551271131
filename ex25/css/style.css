@@ -1,0 +1,9 @@
+:root {
+  --card-image-height: 180px;
+}
+
+.card-img-top {
+  width: 100%;
+  height: var(--card-image-height);
+  object-fit: cover;
+}
