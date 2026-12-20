@@ -6,7 +6,10 @@
   "scripts": {
     "start": "npx live-server .",
     "dev:ex18": "npx live-server ex18",
-    "dev:ex19": "npx live-server ex19"
+    "dev:ex19": "npx live-server ex19",
+    "dev:ex20": "npx live-server ex20",
+    "dev:ex21": "npx live-server ex21",
+    "dev:ex22": "npx live-server ex22"
   },
   "author": "Lưu Quốc Đạt (2551271131 - 67ANM1)",
   "license": "MIT"
