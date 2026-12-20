@@ -17,6 +17,20 @@
   --font-ui: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-border: #334155;
+    --color-badge-bg: #312e81;
+    --color-badge-text: #c7d2fe;
+    --color-btn-bg: #334155;
+    --color-btn-hover: #475569;
+    --color-text: #f1f5f9;
+    --color-text-muted: #cbd5e1;
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -183,4 +197,24 @@ body {
 .plan-cta:focus-visible {
   outline: 2px solid var(--color-brand);
   outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 24px 12px;
+  }
+
+  .pricing-title {
+    font-size: 1.55rem;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .plan-card.is-featured,
+  .plan-card.is-featured:hover {
+    transform: none;
+  }
 }
