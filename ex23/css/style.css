@@ -10,6 +10,17 @@
   --font-ui: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-text: #f1f5f9;
+    --color-text-muted: #94a3b8;
+    --shadow-card: 0 10px 24px rgba(0, 0, 0, 0.45);
+    --shadow-card-hover: 0 16px 34px rgba(0, 0, 0, 0.65);
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -89,4 +100,25 @@ body {
   font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.01em;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  body {
+    padding: 22px 12px;
+  }
+
+  .gallery-title {
+    font-size: 1.45rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
 }
