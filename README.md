@@ -2,7 +2,7 @@
 
 ## 1. Giới thiệu
 
-Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5, CSS3 và JavaScript. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex19`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS, mã JavaScript và tài nguyên hình ảnh đi kèm.
+Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5, CSS3 và JavaScript. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex22`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS, mã JavaScript và tài nguyên hình ảnh đi kèm.
 
 ## 2. Danh sách bài tập
 
@@ -27,10 +27,14 @@ Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiế
 | `ex17` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | `ex17/index.html` |
 | `ex18` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | `ex18/index.html` |
 | `ex19` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | `ex19/index.html` |
+| `ex20` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | `ex20/index.html` |
+| `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `ex21/index.html` |
+| `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | `ex22/index.html` |
 
-### Ghi chú kỹ thuật Chương 3 (`ex18` – `ex19`)
-- **`ex18` (Bông điên điển):** Sử dụng CSS Grid `2fr 1fr`, hiệu ứng Drop Cap (`::first-letter`), danh sách 2 cột (`columns: 2`), hỗ trợ chế độ tối (`prefers-color-scheme: dark`) và responsive 1 cột trên màn hình nhỏ (`<= 720px`).
-- **`ex19` (Mũi Né):** Sử dụng CSS Grid `300px 1fr`, hiệu ứng chữ nổi khối bằng `text-shadow` kép, khung nội dung viền nét đứt `#e07b00`, hỗ trợ chế độ tối (`prefers-color-scheme: dark`) và responsive 1 cột trên mobile.
+### Ghi chú kỹ thuật nổi bật (`ex20` – `ex22`)
+- **`ex20` (Phòng thí nghiệm hiệu ứng ảnh):** 13 nút hiệu ứng (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave` dùng inline SVG `<filter>`, `Mask`, `Alpha`), tiêu đề vàng kim `background-clip: text`, chuyển hiệu ứng mượt bằng `transition`.
+- **`ex21` (Cổng thông tin 4 vùng):** Sử dụng `grid-template-areas: "banner banner banner" "menu main qc"`, giữ nguyên màu thương hiệu `#C62828`/`#8E0000` khi hỗ trợ Dark Mode, 4 liên kết điều hướng hoạt động đến từng phần nội dung và tự gộp 1 cột trên mobile.
+- **`ex22` (Chuyển đổi Sáng / Tối):** Khai báo đầy đủ biến màu trong `:root` và `body.dark-theme`, nút gạt pill `64px × 32px` chuyển đổi mượt bằng `transition`, cập nhật trạng thái trực tiếp và lưu lựa chọn trong `localStorage`.
 
 ## 3. Cấu trúc thư mục
 
@@ -39,42 +43,34 @@ cse122-2551271131/
 ├── .gitignore
 ├── package.json
 ├── README.md
-├── screenshots/
-│   ├── ex18.png
-│   └── ex19.png
-├── ex01/
-│   ├── index.html
-│   └── css/style.css
-├── ...
-├── ex18/
+├── ex01/ … ex19/
+├── ex20/
 │   ├── index.html
 │   ├── css/style.css
-│   └── images/Diendien.jpg
-└── ex19/
+│   ├── js/script.js
+│   └── images/hoahong.gif
+├── ex21/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+└── ex22/
     ├── index.html
     ├── css/style.css
-    └── images/muine.jpg
+    └── js/script.js
 ```
 
-## 4. Cách chạy
+## 4. Cài đặt (Installation)
 
-1. Tải repository về máy (hoặc clone bằng Git):
-   ```bash
-   git clone https://github.com/LQD-310/cse122-2551271131.git
-   cd cse122-2551271131
-   ```
-2. Mở dự án bằng **VS Code**, **npm script** hoặc trình duyệt web bất kỳ:
-   - **Cách 1 (Trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex19/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
-   - **Cách 2 (VS Code Live Server):** Cài tiện ích **Live Server**, nhấn chuột phải vào tệp `exXX/index.html` và chọn **Open with Live Server**.
-   - **Cách 3 (npm script):** Chạy `npm start` (hoặc `npm run dev:ex18`, `npm run dev:ex19`) để khởi động máy chủ cục bộ bằng `live-server`.
+```bash
+git clone https://github.com/LQD-310/cse122-2551271131.git
+cd cse122-2551271131
+```
 
-## 5. Ảnh chụp giao diện
+## 5. Cách sử dụng (Usage)
 
-### Bài 18 — Bông điên điển & Danh sách ẩm thực 2 cột
-![Giao diện Bài 18 - Bông điên điển](screenshots/ex18.png)
-
-### Bài 19 — Mũi Né – Huyền bí và quyến rũ
-![Giao diện Bài 19 - Mũi Né](screenshots/ex19.png)
+- **Cách 1 (Mở trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex22/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
+- **Cách 2 (VS Code Live Server):** Cài tiện ích **Live Server**, nhấn chuột phải vào `exXX/index.html` và chọn **Open with Live Server**.
+- **Cách 3 (npm script):** Chạy `npm start` hoặc `npm run dev:ex20`, `npm run dev:ex21`, `npm run dev:ex22`.
 
 ## 6. Thông tin tác giả
 
