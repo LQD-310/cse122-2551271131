@@ -7,3 +7,17 @@
   height: var(--card-image-height);
   object-fit: cover;
 }
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 720px) {
+  .card-img-top {
+    height: 165px;
+  }
+}
