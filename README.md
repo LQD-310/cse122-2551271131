@@ -2,7 +2,7 @@
 
 ## 1. Giới thiệu
 
-Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5, CSS3 và JavaScript. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex22`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS, mã JavaScript và tài nguyên hình ảnh đi kèm.
+Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiết kế Web (CSE122)** được xây dựng bằng HTML5, CSS3, JavaScript và Bootstrap 6. Mỗi bài tập nằm trong một thư mục riêng biệt (`ex01` – `ex25`), bao gồm cấu trúc tệp HTML, bảng định kiểu CSS, mã JavaScript, tài nguyên hình ảnh và hướng dẫn đi kèm.
 
 ## 2. Danh sách bài tập
 
@@ -30,11 +30,14 @@ Repository này lưu trữ toàn bộ các bài tập thực hành môn **Thiế
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | `ex20/index.html` |
 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | `ex21/index.html` |
 | `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | `ex22/index.html` |
+| `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | `ex23/index.html` |
+| `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | `ex24/index.html` |
+| `ex25` | Trang du lịch với Navbar & Grid (Bootstrap 6) | `ex25/index.html` |
 
-### Ghi chú kỹ thuật nổi bật (`ex20` – `ex22`)
-- **`ex20` (Phòng thí nghiệm hiệu ứng ảnh):** 13 nút hiệu ứng (`Gray`, `Xray`, `Invert`, `FlipH`, `FlipV`, `Glow`, `Shadow`, `Bold Shadow`, `DropShadow`, `Blur`, `Wave` dùng inline SVG `<filter>`, `Mask`, `Alpha`), tiêu đề vàng kim `background-clip: text`, chuyển hiệu ứng mượt bằng `transition`.
-- **`ex21` (Cổng thông tin 4 vùng):** Sử dụng `grid-template-areas: "banner banner banner" "menu main qc"`, giữ nguyên màu thương hiệu `#C62828`/`#8E0000` khi hỗ trợ Dark Mode, 4 liên kết điều hướng hoạt động đến từng phần nội dung và tự gộp 1 cột trên mobile.
-- **`ex22` (Chuyển đổi Sáng / Tối):** Khai báo đầy đủ biến màu trong `:root` và `body.dark-theme`, nút gạt pill `64px × 32px` chuyển đổi mượt bằng `transition`, cập nhật trạng thái trực tiếp và lưu lựa chọn trong `localStorage`.
+### Ghi chú kỹ thuật nổi bật (`ex23` – `ex25`)
+- **`ex23` (Thư viện ảnh Hover Zoom):** Lưới 3 cột (`repeat(3, 1fr)`), thẻ `.o-anh`/`.photo-card` bo góc `12px`, zoom mượt `scale(1.12)`, lớp phủ chú thích `.lop-phu`/`.photo-overlay` chuyển sắc, hỗ trợ responsive (`<= 900px`, `<= 720px`, `<= 480px`), Dark Mode và `prefers-reduced-motion`.
+- **`ex24` (Bảng giá 3 gói):** CSS3 thuần (không Bootstrap), Flexbox dọc căn đều chiều cao & nút CTA, gói Pro `.plan.hot` nổi bật viền `#4f46e5` + `translateY(-10px)`, responsive 1 cột tại `<= 768px` / `<= 480px`, Dark Mode và `prefers-reduced-motion`.
+- **`ex25` (Trang du lịch Bootstrap 6):** Sử dụng Bootstrap `6.0.0-alpha.2` (`lg:navbar-expand`, `<dialog class="drawer">`, `.row.g-7`, `.md:col-4`, `type="module"`), tùy biến `.card-img-top` và tôn trọng `prefers-reduced-motion`.
 
 ## 3. Cấu trúc thư mục
 
@@ -43,20 +46,21 @@ cse122-2551271131/
 ├── .gitignore
 ├── package.json
 ├── README.md
-├── ex01/ … ex19/
-├── ex20/
+├── ex01/ … ex22/
+├── ex23/
 │   ├── index.html
-│   ├── css/style.css
-│   ├── js/script.js
-│   └── images/hoahong.gif
-├── ex21/
-│   ├── index.html
+│   ├── README.md
 │   ├── css/style.css
 │   └── images/
-└── ex22/
+├── ex24/
+│   ├── index.html
+│   ├── README.md
+│   └── css/style.css
+└── ex25/
     ├── index.html
+    ├── README.md
     ├── css/style.css
-    └── js/script.js
+    └── images/
 ```
 
 ## 4. Cài đặt (Installation)
@@ -68,9 +72,9 @@ cd cse122-2551271131
 
 ## 5. Cách sử dụng (Usage)
 
-- **Cách 1 (Mở trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex22/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
+- **Cách 1 (Mở trực tiếp):** Mở trực tiếp tệp `ex01/index.html`, …, `ex25/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
 - **Cách 2 (VS Code Live Server):** Cài tiện ích **Live Server**, nhấn chuột phải vào `exXX/index.html` và chọn **Open with Live Server**.
-- **Cách 3 (npm script):** Chạy `npm start` hoặc `npm run dev:ex20`, `npm run dev:ex21`, `npm run dev:ex22`.
+- **Cách 3 (npm script):** Chạy `npm start` hoặc `npm run dev:ex23`, `npm run dev:ex24`, `npm run dev:ex25`.
 
 ## 6. Thông tin tác giả
 
