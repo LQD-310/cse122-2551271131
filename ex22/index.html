@@ -9,37 +9,39 @@
 <body>
   <main class="theme-wrapper">
     <section class="theme-panel" aria-labelledby="theme-heading">
-      <header class="theme-header">
+      <header class="theme-header thanh-dau">
         <h1 class="theme-title" id="theme-heading">Chế độ Tối / Sáng</h1>
 
         <button
           type="button"
           id="theme-toggle"
-          class="theme-toggle"
+          class="theme-toggle cong-gat"
           role="switch"
           aria-checked="false"
           aria-label="Chuyển đổi giao diện Sáng và Tối"
         >
+          <span class="toggle-icon toggle-sun" aria-hidden="true">☀</span>
+          <span class="toggle-icon toggle-moon" aria-hidden="true">☾</span>
           <span class="toggle-thumb" aria-hidden="true"></span>
         </button>
       </header>
 
       <div class="feature-grid">
-        <article class="feature-card">
+        <article class="feature-card the">
           <h2 class="feature-title">Biến CSS (CSS Variables)</h2>
           <p class="feature-desc">
-            Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.dark-theme</code>.
+            Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.
           </p>
         </article>
 
-        <article class="feature-card">
+        <article class="feature-card the">
           <h2 class="feature-title">Chuyển đổi bằng JavaScript</h2>
           <p class="feature-desc">
-            Nút gạt thêm hoặc bỏ class trên thẻ <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.
+            Nút gạt thêm hoặc bỏ class <code>.toi</code> trên thẻ <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.
           </p>
         </article>
 
-        <article class="feature-card">
+        <article class="feature-card the">
           <h2 class="feature-title">Chuyển màu mượt</h2>
           <p class="feature-desc">
             Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.
@@ -48,7 +50,7 @@
       </div>
 
       <p class="theme-status" id="theme-status" role="status" aria-live="polite">
-        Đây là giao diện ở chế độ SÁNG (đang bật).
+        Giao diện hiện tại: Chế độ SÁNG.
       </p>
     </section>
   </main>
