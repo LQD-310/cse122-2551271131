@@ -33,4 +33,28 @@
     }
     applyEffect(clickedBtn);
   });
+
+  controlBar.addEventListener("keydown", (event) => {
+    const currentIndex = buttons.indexOf(document.activeElement);
+    if (currentIndex === -1) {
+      return;
+    }
+
+    let nextIndex = -1;
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+      nextIndex = (currentIndex + 1) % buttons.length;
+    } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+      nextIndex = (currentIndex - 1 + buttons.length) % buttons.length;
+    } else if (event.key === "Home") {
+      nextIndex = 0;
+    } else if (event.key === "End") {
+      nextIndex = buttons.length - 1;
+    }
+
+    if (nextIndex !== -1) {
+      event.preventDefault();
+      buttons[nextIndex].focus();
+      applyEffect(buttons[nextIndex]);
+    }
+  });
 })();
