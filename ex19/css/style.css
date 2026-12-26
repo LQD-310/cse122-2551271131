@@ -7,11 +7,12 @@
   --color-border: #e07b00;
   --color-highlight: #c62828;
   --color-text: #2b2b2b;
+  --color-text-muted: #555555;
   --shadow-image: 0 12px 28px rgba(0, 0, 0, 0.22);
   --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.06);
   --radius-card: 12px;
   --radius-media: 8px;
-  --font-serif: Georgia, "Times New Roman", serif;
+  --font-serif: "Times New Roman", Cambria, serif;
   --font-ui: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
@@ -19,12 +20,10 @@
   :root {
     --color-page-bg: #121212;
     --color-surface: #1e1e1e;
-    --color-title: #f0c94d;
     --color-title-highlight: #2a2a2a;
     --color-title-shadow: rgba(0, 0, 0, 0.7);
-    --color-border: #fb923c;
-    --color-highlight: #f87171;
     --color-text: #e5e7eb;
+    --color-text-muted: #9ca3af;
     --shadow-image: 0 12px 30px rgba(0, 0, 0, 0.6);
     --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
   }
@@ -77,7 +76,14 @@ body {
   height: auto;
   border-radius: var(--radius-media);
   box-shadow: var(--shadow-image);
-  object-fit: cover;
+}
+
+.destination-caption {
+  margin-top: 10px;
+  font-size: 0.86rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+  text-align: center;
 }
 
 .destination-title {
@@ -135,5 +141,15 @@ body {
 
   .content-box {
     padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 14px 10px;
+  }
+
+  .destination-title {
+    font-size: 22px;
   }
 }
