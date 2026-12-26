@@ -6,11 +6,13 @@
   const statusEl = document.getElementById("theme-status");
 
   function applyTheme(isDark) {
+    document.body.classList.toggle("toi", isDark);
     document.body.classList.toggle("dark-theme", isDark);
+    document.body.classList.toggle("light-theme", !isDark);
     toggleBtn.setAttribute("aria-checked", String(isDark));
     statusEl.textContent = isDark
-      ? "Đây là giao diện ở chế độ TỐI (đang bật)."
-      : "Đây là giao diện ở chế độ SÁNG (đang bật).";
+      ? "Giao diện hiện tại: Chế độ TỐI."
+      : "Giao diện hiện tại: Chế độ SÁNG.";
   }
 
   function loadInitialTheme() {
