@@ -11,7 +11,7 @@
   --radius-box: 12px;
   --radius-btn: 8px;
   --font-ui: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  --font-serif: Georgia, "Times New Roman", serif;
+  --font-serif: "Times New Roman", Cambria, serif;
 }
 
 *,
@@ -60,7 +60,8 @@ body {
   color: var(--color-white);
 }
 
-.showcase-box {
+.showcase-box,
+.khung-anh {
   width: 100%;
   max-width: 560px;
   padding: 24px 24px 18px;
@@ -105,7 +106,8 @@ body {
   color: var(--color-text-muted);
 }
 
-.control-bar {
+.control-bar,
+.thanh-nut {
   width: 100%;
   max-width: 740px;
   display: flex;
@@ -209,7 +211,8 @@ body {
     font-size: 1.2rem;
   }
 
-  .showcase-box {
+  .showcase-box,
+  .khung-anh {
     padding: 16px;
   }
 
@@ -220,5 +223,24 @@ body {
   .filter-btn {
     padding: 8px 12px;
     font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .control-bar,
+  .thanh-nut {
+    gap: 6px;
+  }
+
+  .filter-btn {
+    padding: 7px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .showcase-image,
+  .filter-btn {
+    transition: none;
   }
 }
